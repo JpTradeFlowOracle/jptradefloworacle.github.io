@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-11-25",
+      "top_themes": [
+        "Strategic M&A for capability and market expansion",
+        "Internal restructuring for capital efficiency and governance",
+        "International business consolidation and growth"
+      ],
+      "filing_count": 10
+    },
+    {
       "date": "2026-11-20",
       "top_themes": [
         "Strategic M&A and Divestitures",
@@ -959,5 +968,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-11-20T08:38:50.854319Z"
+  "updated_at": "2026-11-25T06:45:59.430661Z"
 }
