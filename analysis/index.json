@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-11-26",
+      "top_themes": [
+        "Internal Corporate Restructuring & Consolidation",
+        "Strategic M&A and Partnerships",
+        "Risk Mitigation (Legal & Cybersecurity)"
+      ],
+      "filing_count": 10
+    },
+    {
       "date": "2026-11-25",
       "top_themes": [
         "Strategic M&A for capability and market expansion",
@@ -968,5 +977,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-11-25T06:45:59.430661Z"
+  "updated_at": "2026-11-26T08:22:44.875708Z"
 }
