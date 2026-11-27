@@ -1,6 +1,11 @@
 {
   "dates": [
     {
+      "date": "2026-11-27",
+      "top_themes": [],
+      "filing_count": 9
+    },
+    {
       "date": "2026-11-26",
       "top_themes": [
         "Internal Corporate Restructuring & Consolidation",
@@ -977,5 +982,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-11-26T08:22:44.875708Z"
+  "updated_at": "2026-11-27T07:29:07.926104Z"
 }
