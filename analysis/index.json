@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-12-02",
+      "top_themes": [
+        "Cross-shareholding liquidation and capital efficiency",
+        "Corporate restructuring and subsidiary optimization",
+        "Asset recovery and non-operating income generation"
+      ],
+      "filing_count": 9
+    },
+    {
       "date": "2026-11-27",
       "top_themes": [],
       "filing_count": 9
@@ -982,5 +991,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-11-27T07:29:07.926104Z"
+  "updated_at": "2026-12-02T09:27:22.337848Z"
 }
