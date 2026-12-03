@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-12-03",
+      "top_themes": [
+        "Corporate Governance & Equity Incentives",
+        "M&A and Supply Chain Consolidation",
+        "Earnings Revisions & Asset Recoveries"
+      ],
+      "filing_count": 7
+    },
+    {
       "date": "2026-12-02",
       "top_themes": [
         "Cross-shareholding liquidation and capital efficiency",
@@ -991,5 +1000,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-12-02T09:27:22.337848Z"
+  "updated_at": "2026-12-03T09:34:08.385113Z"
 }
