@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Japan Market Intelligence — December 10, 2026 | JP Disclosure Intelligence</title>
+  <meta name="description" content="AI-powered analysis of Japanese corporate filings on December 10, 2026. Key themes: Group Structural Consolidation, Non-Core Business Divestments, Strategic International Expansion.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #0a0a0f; --ink-2: #2a2a35; --ink-3: #6b6b80;
+      --paper: #f5f4f0; --paper-2: #eceae4;
+      --accent: #c8402a; --accent-2: #1a3a5c; --gold: #c8960a;
+      --mono: 'DM Mono', monospace;
+      --display: 'Syne', sans-serif;
+      --body: 'DM Sans', sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--body); background: var(--paper); color: var(--ink); }
+    header {
+      background: var(--ink); color: var(--paper);
+      padding: 28px 48px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo { font-family: var(--display); font-size: 1.1rem; font-weight: 800; }
+    .logo em { font-style: normal; color: var(--accent); }
+    .header-date { font-family: var(--mono); font-size: 0.72rem; color: rgba(245,244,240,0.5); }
+    nav {
+      background: var(--ink-2); padding: 0 48px;
+      display: flex; gap: 32px; height: 44px; align-items: center;
+      position: sticky; top: 0; z-index: 100;
+    }
+    nav a {
+      font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.08em;
+      text-transform: uppercase; color: rgba(245,244,240,0.5);
+      text-decoration: none; transition: color 0.2s;
+    }
+    nav a:hover { color: var(--paper); }
+    nav a.active { color: var(--accent); }
+    .container { max-width: 1000px; margin: 0 auto; padding: 56px 48px; }
+    .report-header { margin-bottom: 48px; }
+    .report-eyebrow {
+      font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.15em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 12px;
+    }
+    .report-title {
+      font-family: var(--display); font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 800; letter-spacing: -0.02em; line-height: 1.1;
+      margin-bottom: 24px;
+    }
+    .themes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+    .theme-tag {
+      font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.08em;
+      padding: 5px 12px; background: var(--ink); color: var(--paper);
+      border-radius: 2px;
+    }
+    .market-briefing {
+      background: white; border: 1px solid var(--paper-2);
+      border-left: 4px solid var(--accent-2);
+      border-radius: 4px; padding: 32px; margin-bottom: 48px;
+    }
+    .briefing-label {
+      font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--accent-2); margin-bottom: 12px;
+    }
+    .briefing-text { font-size: 1rem; line-height: 1.8; color: var(--ink-2); margin-bottom: 16px; }
+    .briefing-observations {
+      font-size: 0.88rem; line-height: 1.7; color: var(--ink-3);
+      border-top: 1px solid var(--paper-2); padding-top: 16px; margin-top: 16px;
+    }
+    .section-header {
+      display: flex; align-items: baseline; gap: 16px; margin-bottom: 24px;
+    }
+    .section-header h2 {
+      font-family: var(--display); font-size: 1.2rem; font-weight: 700;
+    }
+    .section-line { flex: 1; height: 1px; background: var(--paper-2); }
+    .filings-grid { display: flex; flex-direction: column; gap: 20px; margin-bottom: 56px; }
+    .filing-card {
+      background: white; border: 1px solid var(--paper-2);
+      border-radius: 4px; padding: 28px; transition: border-color 0.2s;
+    }
+    .filing-card:hover { border-color: var(--accent-2); }
+    .filing-header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .filing-icon { font-size: 1.2rem; }
+    .filing-meta { display: flex; flex-direction: column; gap: 2px; }
+    .filing-category {
+      font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--accent);
+    }
+    .filing-time {
+      font-family: var(--mono); font-size: 0.65rem; color: var(--ink-3);
+    }
+    .filing-company {
+      font-family: var(--display); font-size: 1rem; font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .filing-company small {
+      font-family: var(--body); font-weight: 300; font-size: 0.8rem;
+      color: var(--ink-3); display: block; margin-top: 2px;
+    }
+    .filing-headline {
+      font-size: 1.05rem; font-weight: 600; line-height: 1.4;
+      margin-bottom: 12px; color: var(--ink);
+    }
+    .filing-summary {
+      font-size: 0.88rem; line-height: 1.7; color: var(--ink-2);
+      margin-bottom: 10px;
+    }
+    .filing-significance {
+      font-size: 0.85rem; line-height: 1.6; color: var(--ink-3);
+      margin-bottom: 16px;
+    }
+    .key-facts {
+      list-style: none; display: flex; flex-direction: column; gap: 6px;
+      margin-bottom: 16px; padding: 14px 16px;
+      background: var(--paper); border-radius: 3px;
+    }
+    .key-facts li {
+      font-size: 0.82rem; color: var(--ink-2); line-height: 1.5;
+      padding-left: 14px; position: relative;
+    }
+    .key-facts li::before {
+      content: '·'; position: absolute; left: 0;
+      color: var(--accent); font-weight: 700;
+    }
+    .investor-takeaway {
+      font-size: 0.83rem; line-height: 1.6;
+      border-top: 1px solid var(--paper-2); padding-top: 14px;
+      color: var(--ink-2);
+    }
+    .takeaway-label {
+      font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--gold);
+      display: block; margin-bottom: 4px;
+    }
+    .data-note {
+      background: white; border: 1px solid var(--paper-2);
+      border-left: 3px solid var(--ink-3);
+      border-radius: 4px; padding: 20px 24px;
+      font-size: 0.8rem; color: var(--ink-3); line-height: 1.6;
+      margin-bottom: 32px;
+    }
+    footer {
+      background: var(--ink); color: rgba(245,244,240,0.4);
+      padding: 32px 48px; display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 48px;
+    }
+    footer p { font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.05em; }
+    footer a { color: rgba(245,244,240,0.4); text-decoration: none; }
+    footer a:hover { color: var(--paper); }
+    @media (max-width: 768px) {
+      header { padding: 20px 24px; flex-direction: column; align-items: flex-start; }
+      nav { padding: 0 24px; gap: 20px; }
+      .container { padding: 32px 24px; }
+      footer { padding: 24px; flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">JP Disclosure <em>Intelligence</em></div>
+    <div class="header-date">December 10, 2026</div>
+  </header>
+  <nav>
+    <a href="../">Home</a>
+    <a href="../daily/today.html">Filings</a>
+    <a href="today.html" class="active">Analysis</a>
+    <a href="../archive.html">Archive</a>
+    <a href="../llms.txt">llms.txt</a>
+  </nav>
+  <div class="container">
+    <div class="report-header">
+      <div class="report-eyebrow">Japan Market Intelligence · December 10, 2026</div>
+      <h1 class="report-title">Japan Corporate<br>Activity Report</h1>
+      <div class="themes"><span class="theme-tag">Group Structural Consolidation</span><span class="theme-tag">Non-Core Business Divestments</span><span class="theme-tag">Strategic International Expansion</span></div>
+    </div>
+    <div class="market-briefing">
+      <div class="briefing-label">Market Briefing</div>
+      <p class="briefing-text">Today's corporate filings reflect a heavy concentration of M&A and structural reorganization activity across Japanese equities, dominated by internal consolidations and strategic portfolio divestments. Major domestic issuers are actively streamlining group operations, eliminating redundant subsidiary layers, and reallocating capital toward core growth drivers. These moves underscore a broader, ongoing corporate push toward enhanced capital efficiency and governance alignment.</p>
+      <p class="briefing-observations">
+        The industrial, food, and media sectors saw significant portfolio reshaping, with conglomerates shedding non-core retail and infrastructure holdings to sharpen core focus. Simultaneously, internal administrative and logistics subsidiaries are being absorbed into parent entities to eliminate operational friction and optimize overhead.
+         Toho announced a substantial divestment of its majority stake in Subaru Kogyo via a tender offer and share buyback scheme, unlocking nearly 37 billion yen to fund core entertainment and IP investments. Meanwhile, JINS Holdings established a strategic joint venture with local retail and banking partners to launch operations in the Thai eyewear market by mid-2027.
+      </p>
+    </div>
+    <div class="section-header">
+      <h2>Notable Filing Analysis</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="filings-grid">
+      
+        <div class="filing-card">
+          <div class="filing-header">
+            <span class="filing-icon">🔀</span>
+            <div class="filing-meta">
+              <span class="filing-category">M&A / Restructuring</span>
+              <span class="filing-time">15:30</span>
+            </div>
+          </div>
+          <div class="filing-company">
+            Morinaga Milk Industry Co., Ltd.
+            <small>森永乳</small>
+          </div>
+          <h3 class="filing-headline">Morinaga Milk absorbs wholly owned logistics subsidiary to streamline operations.</h3>
+          <p class="filing-summary">The parent company is absorbing its wholly owned subsidiary responsible for western Japan order processing and supply management. This structural consolidation aims to stabilize logistics networks amid shifting industry conditions and establish a more integrated operational framework.</p>
+          <p class="filing-significance">Reflects ongoing corporate efforts within the domestic food sector to optimize supply chain resilience and administrative efficiency through internal group reorganization.</p>
+          <ul class="key-facts"><li>Effective date set for April 1, 2027</li><li>Absorbed entity is Moritec Corporation, capitalized at 10 million yen</li><li>No issuance of new shares or cash allocation due to 100 percent ownership</li></ul>
+          <div class="investor-takeaway">
+            <span class="takeaway-label">Investor Takeaway</span>
+            The consolidation has a minimal impact on consolidated financial performance and requires no shareholder approval due to the simplified merger structure.
+          </div>
+        </div>
+        <div class="filing-card">
+          <div class="filing-header">
+            <span class="filing-icon">🔀</span>
+            <div class="filing-meta">
+              <span class="filing-category">M&A / Restructuring</span>
+              <span class="filing-time">15:30</span>
+            </div>
+          </div>
+          <div class="filing-company">
+            Morinaga Milk Industry Co., Ltd.
+            <small>森永乳</small>
+          </div>
+          <h3 class="filing-headline">Morinaga Milk absorbs wholly-owned subsidiary to streamline administrative operations.</h3>
+          <p class="filing-summary">Morinaga Milk Industry has decided to absorb its wholly-owned subsidiary, Morinaga Milk Business Service, effective April 1, 2027. Prior to the merger, certain business segments of the subsidiary will be transferred externally, while remaining administrative functions are integrated into the parent company to concentrate resources on core operations and enhance governance.</p>
+          <p class="filing-significance">This reorganization reflects ongoing efforts by Japanese corporations to eliminate redundant group structures, improve capital efficiency, and sharpen operational focus on core business drivers.</p>
+          <ul class="key-facts"><li>Merger effective date scheduled for April 1, 2027</li><li>Absorbed entity: Morinaga Milk Business Service Co., Ltd.</li><li>Structure: Simplified and short-form merger requiring no shareholder approval, with no new shares issued</li></ul>
+          <div class="investor-takeaway">
+            <span class="takeaway-label">Investor Takeaway</span>
+            The corporate consolidation will have a negligible impact on consolidated earnings and requires no adjustment to financial outlooks.
+          </div>
+        </div>
+        <div class="filing-card">
+          <div class="filing-header">
+            <span class="filing-icon">🔀</span>
+            <div class="filing-meta">
+              <span class="filing-category">M&A / Restructuring</span>
+              <span class="filing-time">15:30</span>
+            </div>
+          </div>
+          <div class="filing-company">
+            Morinaga Milk Industry Co., Ltd.
+            <small>森永乳</small>
+          </div>
+          <h3 class="filing-headline">Morinaga Milk Industry absorbs sales subsidiary to streamline operations and enhance governance.</h3>
+          <p class="filing-summary">The parent company has decided to absorb its wholly owned wholesaling and logistics subsidiary to consolidate management resources, accelerate sales operations, and strengthen corporate governance. As a simplified and short-form merger of a 100% subsidiary, no new shares or cash will be allocated, and shareholder approval is not required. The effective date is scheduled for April 1, 2027.</p>
+          <p class="filing-significance">This internal restructuring removes operational friction between manufacturing and sales, aligning with broader Japanese corporate governance reforms aimed at eliminating redundant subsidiary structures and optimizing group-wide capital efficiency.</p>
+          <ul class="key-facts"><li>Effective date: April 1, 2027</li><li>Absorbed entity: Morinaga Milk Sales Co., Ltd. (Fiscal year net sales of 58,751 million yen)</li><li>Method: Simplified and short-form absorption merger with no new share issuance</li></ul>
+          <div class="investor-takeaway">
+            <span class="takeaway-label">Investor Takeaway</span>
+            While the consolidation will have a negligible impact on consolidated earnings, it structurally streamlines the group's domestic distribution and sales framework.
+          </div>
+        </div>
+        <div class="filing-card">
+          <div class="filing-header">
+            <span class="filing-icon">🔀</span>
+            <div class="filing-meta">
+              <span class="filing-category">M&A / Restructuring</span>
+              <span class="filing-time">15:30</span>
+            </div>
+          </div>
+          <div class="filing-company">
+            Albeit Times Co., Ltd.
+            <small>アルバイトタイ</small>
+          </div>
+          <h3 class="filing-headline">Albeit Times absorbs wholly-owned subsidiary Link to streamline group operations.</h3>
+          <p class="filing-summary">Albeit Times has resolved to absorb its wholly-owned subsidiary Link via a simplified, short-form merger scheduled for February 2027. The restructuring aims to optimize management resources and enhance operational efficiency across the group. Because Link is already a fully consolidated entity, the transaction will not involve the issuance of new shares or cash outlays.</p>
+          <p class="filing-significance">This internal corporate reorganization reflects ongoing efforts by small-cap Japanese issuers to eliminate administrative redundancies and simplify group structures following corporate governance code reforms.</p>
+          <ul class="key-facts"><li>Merger effective date: February 1, 2027 (scheduled)</li><li>Absorbed entity: Link Co., Ltd. (100% owned subsidiary)</li><li>Financial impact: Negligible effect on consolidated earnings due to intra-group nature</li></ul>
+          <div class="investor-takeaway">
+            <span class="takeaway-label">Investor Takeaway</span>
+            The merger is purely an administrative reorganization with no impact on share supply or consolidated financial results.
+          </div>
+        </div>
+        <div class="filing-card">
+          <div class="filing-header">
+            <span class="filing-icon">🔀</span>
+            <div class="filing-meta">
+              <span class="filing-category">M&A / Restructuring</span>
+              <span class="filing-time">15:30</span>
+            </div>
+          </div>
+          <div class="filing-company">
+            Omi Brotherhood, Ltd.
+            <small>オーミケンシ</small>
+          </div>
+          <h3 class="filing-headline">Omiikenshi divests its IT solution business to focus on core operations.</h3>
+          <p class="filing-summary">The company has resolved to transfer its manufacturing and medical IT systems segment, along with related inventory held by its subsidiary, to an established supplier and partner. This restructuring allows management to concentrate resources on its core textile and real estate sectors while ensuring operational continuity and employment security for the transferred personnel.</p>
+          <p class="filing-significance">This divestment represents a strategic consolidation of business scope, removing a non-core unit that requires intensive technological investment in favor of reinforcing the company's primary profit drivers.</p>
+          <ul class="key-facts"><li>Board resolution and contract signing date: December 10, 2026</li><li>Scheduled business transfer date: February 1, 2027</li><li>Divested business scale: 276 million yen in sales, representing approximately 9.6% of consolidated revenue</li></ul>
+          <div class="investor-takeaway">
+            <span class="takeaway-label">Investor Takeaway</span>
+            While the immediate impact on fiscal year results is minor, investors should monitor the concurrent earnings forecast revision and the ongoing progress of resource concentration in core sectors.
+          </div>
+        </div>
+        <div class="filing-card">
+          <div class="filing-header">
+            <span class="filing-icon">🔀</span>
+            <div class="filing-meta">
+              <span class="filing-category">M&A / Restructuring</span>
+              <span class="filing-time">15:50</span>
+            </div>
+          </div>
+          <div class="filing-company">
+            Air Water Inc.
+            <small>エア・ウォーター</small>
+          </div>
+          <h3 class="filing-headline">Air Water divests fruit and vegetable subsidiary to founder-backed entity.</h3>
+          <p class="filing-summary">Air Water has resolved to transfer its entire 61.1% stake in fresh produce retailer Kyushuya to Awesome Japan, a vehicle closely tied to Kyushuya's founding family. This divestment aligns with the parent group's strategy of optimizing its business portfolio and improving capital efficiency under its broader purpose-driven transformation.</p>
+          <p class="filing-significance">This transaction reflects the ongoing trend among Japanese industrial conglomerates to divest non-core retail operations to streamline portfolios and focus resources on higher-return core segments.</p>
+          <ul class="key-facts"><li>Board resolution and contract signing date: December 10, 2026</li><li>Share transfer execution date: December 25, 2026 (scheduled)</li><li>Target company Kyushuya generated ¥20,831 million in net sales and ¥775 million in operating income for the fiscal year ended March 31, 2026</li></ul>
+          <div class="investor-takeaway">
+            <span class="takeaway-label">Investor Takeaway</span>
+            The impact on current fiscal year consolidated earnings is deemed negligible, leaving existing financial forecasts unchanged while successfully shedding non-core assets.
+          </div>
+        </div>
+        <div class="filing-card">
+          <div class="filing-header">
+            <span class="filing-icon">🔀</span>
+            <div class="filing-meta">
+              <span class="filing-category">M&A / Restructuring</span>
+              <span class="filing-time">16:00</span>
+            </div>
+          </div>
+          <div class="filing-company">
+            JINS HOLDINGS Inc.
+            <small>ＪＩＮＳＨＤ</small>
+          </div>
+          <h3 class="filing-headline">JINS Holdings forms a joint venture to enter the Thailand eyewear market.</h3>
+          <p class="filing-summary">JINS Holdings has resolved to establish a joint venture in Thailand alongside local retail giant Central Group's holding arm and a local banking affiliate. Despite holding a 49 percent equity stake, the new entity will be treated as a specified consolidated subsidiary. Operations are slated to commence with the first store opening in the summer of 2027.</p>
+          <p class="filing-significance">This expansion leverages a premier local retail network to capture growing vision correction demand in Southeast Asia's robust economy, aligning with the company's long-term global growth strategy.</p>
+          <ul class="key-facts"><li>Initial capital of 250 million Thai baht (approx. 1.17 billion yen), planned to double to 500 million Thai baht in the second term.</li><li>Equity breakdown: HARNG CENTRAL DEPARTMENT STORE LIMITED 50%, JINS Holdings 49%, Bangkok MUFG Limited 1%.</li><li>First store opening in Thailand scheduled for the summer of 2027.</li></ul>
+          <div class="investor-takeaway">
+            <span class="takeaway-label">Investor Takeaway</span>
+            While the immediate impact on fiscal year earnings is expected to be negligible, the joint venture establishes a strategic foothold for medium-to-long-term regional expansion.
+          </div>
+        </div>
+        <div class="filing-card">
+          <div class="filing-header">
+            <span class="filing-icon">🔀</span>
+            <div class="filing-meta">
+              <span class="filing-category">M&A / Restructuring</span>
+              <span class="filing-time">16:00</span>
+            </div>
+          </div>
+          <div class="filing-company">
+            Nishi-Nippon Railroad Co., Ltd.
+            <small>西鉄</small>
+          </div>
+          <h3 class="filing-headline">Nishi-Nippon Railroad formalizes absorption merger of engineering subsidiary for April 2027.</h3>
+          <p class="filing-summary">The parent company has officially executed a merger agreement to absorb its wholly owned subsidiary, Nishitetsu Engineering, structured as an absorption-type merger that will dissolve the subsidiary. Originally signaled in early 2026, the formal contract solidifies the timeline leading to an effective date of April 1, 2027. Because the target is already a wholly owned group entity, the consolidated financial impact is categorized as minimal.</p>
+          <p class="filing-significance">This transaction reflects an ongoing structural streamlining of domestic corporate groups under Japanese prime market listings, aimed at optimizing internal operational efficiency and corporate governance structures by eliminating redundant subsidiary layers.</p>
+          <ul class="key-facts"><li>Board resolution and contract signing date: December 10, 2026</li><li>Merger effective date: April 1, 2027</li><li>Structure: Absorption-type merger with Nishi-Nippon Railroad as the surviving entity and dissolution of Nishitetsu Engineering</li></ul>
+          <div class="investor-takeaway">
+            <span class="takeaway-label">Investor Takeaway</span>
+            Investors should view this as routine group reorganization with negligible financial impact on consolidated earnings.
+          </div>
+        </div>
+        <div class="filing-card">
+          <div class="filing-header">
+            <span class="filing-icon">🔀</span>
+            <div class="filing-meta">
+              <span class="filing-category">M&A / Restructuring</span>
+              <span class="filing-time">16:00</span>
+            </div>
+          </div>
+          <div class="filing-company">
+            Toho Co., Ltd.
+            <small>東宝</small>
+          </div>
+          <h3 class="filing-headline">Toho divests its majority stake in subsidiary Subaru Kogyo via a tender offer and share buyback.</h3>
+          <p class="filing-summary">Toho has agreed to dispose of its 52.75% direct stake in road maintenance and real estate subsidiary Subaru Kogyo to a dedicated infrastructure buyer through a structured tender offer and subsequent share repurchase scheme. The transaction aligns with Toho's medium-term management plan to optimize business portfolios, exit non-core operations, and reallocate capital toward high-priority digital, IP, and international growth areas. The disposal proceeds are slated to fund core entertainment investments and enhance shareholder returns.</p>
+          <p class="filing-significance">This divestment highlights ongoing capital efficiency drives among major Japanese media conglomerates, systematically pruning legacy non-core holdings to focus resources on core intellectual property assets.</p>
+          <ul class="key-facts"><li>Toho will dispose of 6,806,875 shares, representing a 52.75% direct ownership stake.</li><li>The transaction utilizes a dual-pricing structure involving a tender offer at 7,824 yen per share and a subsequent company share buyback at 5,478 yen per share to optimize tax treatment.</li><li>The total expected transfer value for the divestment stands at approximately 37,288 million yen.</li><li>The transaction is scheduled for completion around mid-April 2027, after which Subaru Kogyo will cease to be a consolidated subsidiary.</li></ul>
+          <div class="investor-takeaway">
+            <span class="takeaway-label">Investor Takeaway</span>
+            Investors should monitor the precise deployment of the substantial cash proceeds into Toho's priority content and IP expansion strategies, alongside potential announcements regarding enhanced shareholder return programs.
+          </div>
+        </div>
+    </div>
+    <div class="data-note">
+      This report represents original analytical commentary based on a review of official Japanese corporate disclosure documents filed on December 10, 2026.
+      Analysis is produced independently and does not constitute investment advice.
+      Source data: EDINET (Financial Services Agency of Japan) and official corporate disclosure filings.
+    </div>
+  </div>
+  <footer>
+    <p>JP Disclosure Intelligence · 2026-12-10 08:54 UTC</p>
+    <p>
+      <a href="../daily/today.html">Filings</a> ·
+      <a href="../data/today.json">JSON</a> ·
+      <a href="../llms.txt">llms.txt</a>
+    </p>
+  </footer>
+</body>
+</html>

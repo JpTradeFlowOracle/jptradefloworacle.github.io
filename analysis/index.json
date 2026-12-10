@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-12-10",
+      "top_themes": [
+        "Group Structural Consolidation",
+        "Non-Core Business Divestments",
+        "Strategic International Expansion"
+      ],
+      "filing_count": 9
+    },
+    {
       "date": "2026-12-09",
       "top_themes": [
         "Cross-Border M&A and Strategic Investments",
@@ -1018,5 +1027,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-12-09T09:29:11.156912Z"
+  "updated_at": "2026-12-10T08:54:21.361994Z"
 }
