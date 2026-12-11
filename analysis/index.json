@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-12-11",
+      "top_themes": [
+        "Cross-Border and Domestic M&A Expansion",
+        "Portfolio Pivot Toward Digital Content and AI",
+        "Real Estate Financing and Asset Restructuring"
+      ],
+      "filing_count": 5
+    },
+    {
       "date": "2026-12-10",
       "top_themes": [
         "Group Structural Consolidation",
@@ -1027,5 +1036,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-12-10T08:54:21.361994Z"
+  "updated_at": "2026-12-11T10:19:12.902035Z"
 }
