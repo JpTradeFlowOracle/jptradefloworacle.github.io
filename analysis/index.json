@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-12-14",
+      "top_themes": [
+        "Cross-Border Expansion & ASEAN Market Entry",
+        "Post-Merger Integration & Subsidiary Streamlining",
+        "Domestic Corporate Restructuring & Liquidity Actions"
+      ],
+      "filing_count": 8
+    },
+    {
       "date": "2026-12-11",
       "top_themes": [
         "Cross-Border and Domestic M&A Expansion",
@@ -1036,5 +1045,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-12-11T10:19:12.902035Z"
+  "updated_at": "2026-12-14T10:47:17.180714Z"
 }
