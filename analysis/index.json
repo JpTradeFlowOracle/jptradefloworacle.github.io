@@ -1,6 +1,11 @@
 {
   "dates": [
     {
+      "date": "2026-12-15",
+      "top_themes": [],
+      "filing_count": 6
+    },
+    {
       "date": "2026-12-14",
       "top_themes": [
         "Cross-Border Expansion & ASEAN Market Entry",
@@ -1045,5 +1050,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-12-14T10:47:17.180714Z"
+  "updated_at": "2026-12-15T09:57:00.589978Z"
 }
