@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-12-16",
+      "top_themes": [
+        "Cross-Border Expansion and International Ventures",
+        "Energy Transition and Large-Scale Storage Investments",
+        "Group Restructuring and Post-Merger Integration"
+      ],
+      "filing_count": 6
+    },
+    {
       "date": "2026-12-15",
       "top_themes": [],
       "filing_count": 6
@@ -1050,5 +1059,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-12-15T09:57:00.589978Z"
+  "updated_at": "2026-12-16T10:07:07.075582Z"
 }
