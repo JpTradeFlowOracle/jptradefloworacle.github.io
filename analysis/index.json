@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-12-17",
+      "top_themes": [
+        "Portfolio Optimization and Divestment of Non-Core Assets",
+        "Internal Group Restructuring and Subsidiary Consolidations",
+        "International Expansion and Cross-Border Transaction Adjustments"
+      ],
+      "filing_count": 10
+    },
+    {
       "date": "2026-12-16",
       "top_themes": [
         "Cross-Border Expansion and International Ventures",
@@ -1059,5 +1068,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-12-16T10:07:07.075582Z"
+  "updated_at": "2026-12-17T07:53:12.565721Z"
 }
