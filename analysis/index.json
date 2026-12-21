@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-12-21",
+      "top_themes": [
+        "Portfolio Restructuring and Divestments",
+        "Renewable Energy and Circular Economy Expansion",
+        "Governance Consolidation and Wholly Owned Subsidiary Integration"
+      ],
+      "filing_count": 10
+    },
+    {
       "date": "2026-12-18",
       "top_themes": [
         "Real Estate Monetization and Portfolio Expansion",
@@ -1077,5 +1086,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-12-18T10:52:56.165160Z"
+  "updated_at": "2026-12-21T08:01:05.729524Z"
 }
