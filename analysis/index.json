@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-12-24",
+      "top_themes": [
+        "Strategic M&A and Vertical Integration",
+        "Portfolio Rationalization and Divestments",
+        "Internal Corporate Reorganizations"
+      ],
+      "filing_count": 8
+    },
+    {
       "date": "2026-12-23",
       "top_themes": [
         "Cross-Border Acquisitions",
@@ -1104,5 +1113,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-12-23T11:00:44.436320Z"
+  "updated_at": "2026-12-24T10:11:27.542931Z"
 }
