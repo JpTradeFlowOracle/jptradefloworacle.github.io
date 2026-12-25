@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-12-25",
+      "top_themes": [
+        "Corporate Restructuring and Subsidiary Absorption",
+        "Cross-Border M&A and Debt Financing",
+        "Digital Infrastructure and IT Expansion"
+      ],
+      "filing_count": 10
+    },
+    {
       "date": "2026-12-24",
       "top_themes": [
         "Strategic M&A and Vertical Integration",
@@ -1113,5 +1122,5 @@
       "filing_count": 2
     }
   ],
-  "updated_at": "2026-12-24T10:11:27.542931Z"
+  "updated_at": "2026-12-25T07:46:12.444818Z"
 }
